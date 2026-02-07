@@ -1,0 +1,9 @@
+
+{
+  "name": "ING-GROUPE Congo Platform",
+  "description": "Plateforme web officielle de ING-GROUPE Congo, spécialisée dans l'ingénierie, les services technologiques et le conseil stratégique.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

@@ -1,0 +1,24 @@
+# Configuration Render pour déploiement automatique
+# Place ce fichier à la racine du projet ou dans backend/
+
+services:
+  - type: web
+    name: ing-groupe-backend
+    env: node
+    plan: free  # ou starter, standard, pro selon tes besoins
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      # DATABASE_URL sera automatiquement injecté si tu l'as configuré dans Render
+      # Sinon, configure-le manuellement dans le dashboard Render
+      - key: FRONTEND_URL
+        value: http://localhost:3000  # Change avec l'URL de ton frontend
+      - key: JWT_SECRET
+        generateValue: true  # Render génère automatiquement une clé secrète
+      - key: BCRYPT_ROUNDS
+        value: 10
+

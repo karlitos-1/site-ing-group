@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ING-GROUPE Congo | Excellence Ingénierie & Technologie</title>
+    <meta name="description" content="Leader en ingénierie, BTP, services technologiques et conseil stratégique au Congo. Expertises locales aux standards internationaux." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'ing-primary': '#0F172A',
+              'ing-primary-dark': '#020617',
+              'ing-secondary': '#1E40AF',
+              'ing-accent': '#F97316',
+              'ing-accent-light': '#FB923C',
+              'ing-cyan': '#06B6D4',
+              'ing-cyan-light': '#22D3EE',
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        /* Palette ING-GROUPE - Couleurs du logo */
+        --ing-primary: #0F172A;      /* Bleu très foncé / Navy */
+        --ing-primary-dark: #020617; /* Bleu presque noir */
+        --ing-secondary: #1E40AF;    /* Bleu royal */
+        --ing-accent: #F97316;       /* Orange vif (accent du logo) */
+        --ing-accent-light: #FB923C; /* Orange clair */
+        --ing-cyan: #06B6D4;         /* Cyan pour les highlights */
+        --ing-cyan-light: #22D3EE;   /* Cyan clair */
+        --ing-success: #10B981;      /* Vert émeraude */
+        --ing-warning: #F59E0B;      /* Jaune/Ambre */
+        --ing-gray-50: #F8FAFC;
+        --ing-gray-100: #F1F5F9;
+        --ing-gray-200: #E2E8F0;
+        --ing-gray-900: #0F172A;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, h4, .font-display {
+        font-family: 'Poppins', sans-serif;
+      }
+      ::selection {
+        background-color: var(--ing-accent);
+        color: white;
+      }
+      /* Custom scrollbar avec couleurs ING-GROUPE */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--ing-gray-100);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--ing-primary);
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--ing-secondary);
+      }
+      /* Animation du carrousel partenaires */
+      @keyframes partners-marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+        "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50 text-slate-900 overflow-x-hidden selection:bg-cyan-500 selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
